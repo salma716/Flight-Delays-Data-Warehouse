@@ -1,0 +1,18 @@
+
+# Données internes générées par KNIME
+**/data.zip
+**/data/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Données volumineuses
+*.parquet
+
+# Fichiers sensibles
+.env
+*.secret
